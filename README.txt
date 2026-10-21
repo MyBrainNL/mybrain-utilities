@@ -4,8 +4,8 @@ Donate link: https://mybrain.nl/en/
 Tags: utilities, openstreetmap, map, htaccess
 Requires at least: 5.2
 Requires PHP: 7.0
-Tested up to: 7.0
-Stable tag: 1.1.5
+Tested up to: 7.1
+Stable tag: 1.1.6
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -118,6 +118,9 @@ You can report problems on [this support forum](https://wordpress.org/support/pl
 
 
 == Changelog ==
+
+= 1.1.6 - 21 October 2026 =
+* Tested Up To WordPress v7.1
 
 = 1.1.5 - 9 June 2026 =
 * Tested Up To WordPress v7.0
